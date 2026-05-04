@@ -1,0 +1,28 @@
+/getPreference/:id
+curl -X GET http:/localhost:3000/getPreference/40
+{"MemberID":40,"PreferredRoleID":null,"PreferredCategory":"Development","MinYearsExp":0,"MaxYearsExp":8,"GenderPref":null,"MaxDistanceKm":100}
+      
+/getSkill/:id
+ curl -X GET http:/localhost:3000/getSkill/40
+{"MemberID":40,"SkillID":2,"ProficiencyLevel":"Intermediate"}
+
+The total number of matches where the communication information was exposed as part of thematching process.
+/getAllMatches
+[{"Member1ID":1,"Member2ID":2},{"Member1ID":3,"Member2ID":4},{"Member1ID":6,"Member2ID":7},{"Member1ID":31,"Member2ID":40},{"Member1ID":40,"Member2ID":50},{"Member1ID":40,"Member2ID":42},{"Member1ID":40,"Member2ID":46},{"Member1ID":40,"Member2ID":47},{"Member1ID":40,"Member2ID":43},{"Member1ID":40,"Member2ID":41},{"Member1ID":40,"Member2ID":44},{"Member1ID":40,"Member2ID":45},{"Member1ID":40,"Member2ID":48},{"Member1ID":25,"Member2ID":40},{"Member1ID":15,"Member2ID":40},{"Member1ID":30,"Member2ID":40},{"Member1ID":1,"Member2ID":40},{"Member1ID":24,"Member2ID":40},{"Member1ID":6,"Member2ID":40},{"Member1ID":39,"Member2ID":40},{"Member1ID":36,"Member2ID":40},{"Member1ID":27,"Member2ID":40},{"Member1ID":28,"Member2ID":40},{"Member1ID":29,"Member2ID":40},{"Member1ID":8,"Member2ID":40},{"Member1ID":37,"Member2ID":40},{"Member1ID":3,"Member2ID":40},{"Member1ID":10,"Member2ID":40},{"Member1ID":22,"Member2ID":40},{"Member1ID":35,"Member2ID":40},{"Member1ID":4,"Member2ID":40},{"Member1ID":7,"Member2ID":40},{"Member1ID":38,"Member2ID":40},{"Member1ID":2,"Member2ID":40},{"Member1ID":11,"Member2ID":40},{"Member1ID":16,"Member2ID":40},{"Member1ID":13,"Member2ID":40},{"Member1ID":20,"Member2ID":40},{"Member1ID":19,"Member2ID":40},{"Member1ID":12,"Member2ID":40},{"Member1ID":23,"Member2ID":40},{"Member1ID":18,"Member2ID":40},{"Member1ID":21,"Member2ID":40},{"Member1ID":17,"Member2ID":40}]
+
+Lastly what is the total number of matches to date.
+u can use .count on the above result
+
+Now u can add contacts through
+/addContact/:id
+updated successfully
+
+fetch contact information given an ID
+/getContact/:id
+[{"MemberContactDetailsID":1,"PreferredContactMethod":"email","ContactIdentifier":"test@example.com","MemberID":5}]
+
+{
+    MemberID : 20,
+    Rating : 5,
+    Comment : Great Service
+}

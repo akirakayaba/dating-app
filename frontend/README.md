@@ -1,0 +1,1 @@
+SyncUp is a dating application for IT professionals that pairs members using their certain technical skills or abilities as a search criteria. There is no manual searching since the system will automatically suggest potential candidates based off their desired skills set.

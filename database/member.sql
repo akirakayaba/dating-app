@@ -1,0 +1,8 @@
+CREATE TABLE Member (
+    ID INT NOT NULL AUTO_INCREMENT,
+    Email VARCHAR(255) NOT NULL,
+    Password VARCHAR(255) NOT NULL,
+    DateOfBirth DATE NOT NULL,
+    PRIMARY KEY (ID),
+    UNIQUE (Email)
+);

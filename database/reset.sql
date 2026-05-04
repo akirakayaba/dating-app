@@ -1,0 +1,13 @@
+SET FOREIGN_KEY_CHECKS = 0;
+DELETE FROM MemberSkill;
+DELETE FROM MemberPreferences;
+DELETE FROM MemberContactDetails;
+DELETE FROM MemberInteraction;
+DELETE FROM UserFeed;
+DELETE FROM CompatibilityScores;
+DELETE FROM MemberProfile;
+DELETE FROM Member;
+ALTER TABLE Member AUTO_INCREMENT = 1;
+ALTER TABLE MemberProfile AUTO_INCREMENT = 1;
+ALTER TABLE MemberInteraction AUTO_INCREMENT = 1;
+SET FOREIGN_KEY_CHECKS = 1;

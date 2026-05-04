@@ -1,0 +1,147 @@
+import { Dimensions, StyleSheet } from "react-native";
+
+const { width, height } = Dimensions.get("window");
+
+const AVATAR_SIZE = 120;
+
+export const matchScreenStyle = StyleSheet.create({
+  container: {
+    flex: 1,
+    alignItems: "center",
+    justifyContent: "center",
+    paddingHorizontal: 24,
+  },
+  glowLeft: {
+    position: "absolute",
+    width: 280,
+    height: 280,
+    borderRadius: 140,
+    backgroundColor: "rgba(255,77,103,0.18)",
+    top: height * 0.15,
+    left: -80,
+  },
+  glowRight: {
+    position: "absolute",
+    width: 220,
+    height: 220,
+    borderRadius: 110,
+    backgroundColor: "rgba(31,200,219,0.14)",
+    bottom: height * 0.2,
+    right: -60,
+  },
+  titleWrap: {
+    alignItems: "center",
+    marginBottom: 48,
+  },
+  title: {
+    fontSize: 42,
+    fontWeight: "800",
+    color: "#fff",
+    letterSpacing: -0.5,
+    textShadowColor: "rgba(255,77,103,0.5)",
+    textShadowOffset: { width: 0, height: 0 },
+    textShadowRadius: 20,
+  },
+  subtitle: {
+    marginTop: 8,
+    fontSize: 15,
+    color: "rgba(255,255,255,0.55)",
+    fontWeight: "400",
+    letterSpacing: 0.2,
+  },
+  avatarsRow: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    marginBottom: 52,
+    gap: 0,
+  },
+  avatarWrapper: {
+    alignItems: "center",
+    gap: 10,
+  },
+  avatarRing: {
+    width: AVATAR_SIZE + 6,
+    height: AVATAR_SIZE + 6,
+    borderRadius: (AVATAR_SIZE + 6) / 2,
+    padding: 3,
+    shadowColor: "#ff4d67",
+    shadowOffset: { width: 0, height: 6 },
+    shadowOpacity: 0.45,
+    shadowRadius: 16,
+    elevation: 10,
+  },
+  avatar: {
+    width: AVATAR_SIZE,
+    height: AVATAR_SIZE,
+    borderRadius: AVATAR_SIZE / 2,
+    borderWidth: 3,
+    borderColor: "#0d0d1a",
+  },
+  avatarName: {
+    color: "#ffffff",
+    fontSize: 13,
+    fontWeight: "600",
+    letterSpacing: 0.4,
+  },
+  heartBadge: {
+    zIndex: 10,
+    marginHorizontal: -14,
+  },
+  heartGradient: {
+    width: 52,
+    height: 52,
+    borderRadius: 26,
+    alignItems: "center",
+    justifyContent: "center",
+    borderWidth: 3,
+    borderColor: "#0d0d1a",
+    shadowColor: "#ff4d67",
+    shadowOffset: { width: 0, height: 4 },
+    shadowOpacity: 0.7,
+    shadowRadius: 12,
+    elevation: 12,
+  },
+  heartEmoji: {
+    fontSize: 24,
+  },
+  actions: {
+    width: "100%",
+    gap: 12,
+    alignItems: "center",
+  },
+  primaryBtnWrap: {
+    width: "100%",
+    borderRadius: 999,
+    overflow: "hidden",
+    shadowColor: "#ff4d67",
+    shadowOffset: { width: 0, height: 8 },
+    shadowOpacity: 0.45,
+    shadowRadius: 18,
+    elevation: 10,
+  },
+  primaryBtn: {
+    paddingVertical: 16,
+    alignItems: "center",
+    borderRadius: 999,
+  },
+  primaryText: {
+    color: "#fff",
+    fontSize: 16,
+    fontWeight: "700",
+    letterSpacing: 0.4,
+  },
+  secondaryBtn: {
+    paddingVertical: 14,
+    paddingHorizontal: 40,
+    borderRadius: 999,
+    borderWidth: 1.5,
+    backgroundColor: "#6C63FF",
+  },
+  secondaryText: {
+    color: "#ffffff",
+    fontSize: 15,
+    fontWeight: "500",
+    letterSpacing: 0.3,
+  },
+});
